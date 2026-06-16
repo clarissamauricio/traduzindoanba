@@ -1,0 +1,287 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#C8102E;
+    font-family: 'Fjalla One', sans-serif;
+}
+
+/* HEADER */
+
+header{
+    background:#0E1D33;
+    height:120px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 25px;
+}
+
+.logo img{
+    height:115px;
+}
+
+.titulo{
+    text-align:center;
+}
+
+.titulo h1{
+    color:#163A72;
+    font-size:55px;
+}
+
+.titulo p{
+    color:#C8102E;
+    font-size:18px;
+}
+
+.redes img{
+    width:60px;
+    margin-left:15px;
+}
+
+/* MENU */
+
+nav{
+    background:#C8102E;
+}
+
+nav ul{
+    list-style:none;
+    text-align:center;
+    padding:15px;
+}
+
+nav li{
+    display:inline;
+}
+
+nav a{
+    color:#163A72;
+    text-decoration:none;
+    font-size:30px;
+    margin:0 30px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color: #0E1D33;
+    transform: scale(1.05);
+}
+
+nav li{
+    display:inline-block;
+    position:relative;
+}
+
+.textovermelho:hover {
+    color: #C8102E;
+    transform: scale(1.05);
+}
+
+.submenuleste {
+    display:none;
+    position:absolute;
+    top:90%;
+    left:50%;
+    transform:translateX(-50%);
+    background-color:#0E1D33;
+    border-radius: 10px;
+    min-width:200px;
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+    z-index:100;
+}
+
+.submenuleste a{
+    display:block;
+    padding:15px;
+    text-decoration:none;
+    color:#163A72;
+}
+
+.dropdown:hover .submenuleste{
+    display:block;
+    color: #C8102E;
+}
+
+.textovermelho2:hover {
+    color: #C8102E;
+    transform: scale(1.05);
+}
+
+.submenuoeste {
+    display:none;
+    position:absolute;
+    top:90%;
+    left:50%;
+    transform:translateX(-50%);
+    background-color:#0E1D33;
+    border-radius: 10px;
+    min-width:200px;
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+    z-index:100;
+}
+
+.submenuoeste a{
+    display:block;
+    padding:15px;
+    text-decoration:none;
+    color:#163A72;
+}
+
+.dropdown2:hover .submenuoeste{
+    display:block;
+    color: #C8102E;
+}
+
+/* CARD PRINCIPAL */
+
+.noticia{
+    width: 95%;
+    height: 715px;
+    background-color: #163A72;
+    margin: 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #0E1D33;
+    position: relative;
+}
+
+/* MANCHETE */
+
+.manchete h2{
+    color: #C8102E;
+    font-size: 60px;
+    width: 40%;
+}
+
+/* ÁREA DOS TIMES */
+
+.confronto{
+    width: 550px;
+    height: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.time76{
+    width: 360px;
+    position: absolute;
+    right: 50%;
+    bottom: 0;
+    top: 48%;
+    transition: 0.3s;
+}
+
+.timeceltics{
+    width: 360px;
+    position: absolute;
+    left: 51%;
+    top: 1%;
+    transition: 0.3s;
+}
+
+.time76:hover {
+    transform: scale(1.06);
+}
+
+.timeceltics:hover {
+    transform: scale(1.06);
+}
+
+.versus{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: #C8102E;
+    font-size: 80px;
+    font-weight: bold;
+}
+
+/* PLACARES */
+
+.placar-esquerda{
+    position: absolute;
+    left: 80px;
+    top: 65%;
+    bottom: 120px;
+
+    color: #C8102E;
+    font-size: 120px;
+    font-weight: bold;
+}
+
+.placar-direita{
+    position: absolute;
+    right: 80px;
+    top: 80px;
+
+    color: #C8102E;
+    font-size: 120px;
+    font-weight: bold;
+}
+
+/* PERGUNTA */
+
+.pergunta{
+    position: absolute;
+    right: 40px;
+    bottom: 40px;
+
+    color: #C8102E;
+    font-size: 60px;
+    text-align: right;
+    width: 40%;
+}
+
+/* BOTÃO */
+
+.area-botao{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.botao{
+    background-color: #163A72;
+    color: #C8102E;
+    padding: 12px 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #0E1D33;
+    font-size: 18px;
+    transition: 0.3s;
+    font-family: 'Fjalla One', sans-serif;
+    cursor: pointer;
+    appearance: none;
+    border: none;
+    outline: none;
+}
+
+.botao:hover{
+    background-color: #0E1D33;
+
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #0E1D33;
+    padding: 25px;
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+.texto-rodape {
+    margin: 0;
+    color: #B71E2E;
+    font-size: 22px;
+    letter-spacing: 1px;
+}

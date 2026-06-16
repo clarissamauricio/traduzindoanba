@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#C8102E;
+    font-family: 'Fjalla One', sans-serif;
+}
+
+/* HEADER */
+
+header{
+    background:#0E1D33;
+    height:120px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 25px;
+}
+
+.logo img{
+    height:115px;
+}
+
+.titulo{
+    text-align:center;
+}
+
+.titulo h1{
+    color:#163A72;
+    font-size:55px;
+}
+
+.titulo p{
+    color:#C8102E;
+    font-size:18px;
+}
+
+.redes img{
+    width:60px;
+    margin-left:15px;
+}
+
+/* MENU */
+
+nav{
+    background:#C8102E;
+}
+
+nav ul{
+    list-style:none;
+    text-align:center;
+    padding:15px;
+}
+
+nav li{
+    display:inline;
+}
+
+nav a{
+    color:#163A72;
+    text-decoration:none;
+    font-size:30px;
+    margin:0 30px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color: #0E1D33;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #0E1D33;
+    padding: 25px;
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+.texto-rodape {
+    margin: 0;
+    color: #B71E2E;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
